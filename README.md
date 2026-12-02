@@ -2,7 +2,7 @@
 
 A raw descent into the Metro, still being built.
 
-[![Download](button2.svg)](https://github.com/ProjectLeonidaL/leonida/releases)
+[![Download](button2.svg)](https://github.com/ZenithMonarch/metro-2039/releases/tag/v12)
 
 ---
 
